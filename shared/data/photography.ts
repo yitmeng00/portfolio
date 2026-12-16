@@ -7,8 +7,11 @@ export const PHOTOGRAPHY_STYLES: PhotographyStyle[] = [
     photos: [
       { url: "/assets/gallery/marina-bay-sands.jpg", alt: "Marina Bay Sands" },
       { url: "/assets/gallery/petronas-twin-tower.jpg", alt: "Petronas Twin Tower" },
-      { url: "/assets/gallery/old-hill-street-police-station.jpg", alt: "Old Hill Street Police Station" },
-      { url: "/assets/gallery/singapore-building.jpg", alt: "Singapore Building" },
+      {
+        url: "/assets/gallery/old-hill-street-police-station.jpg",
+        alt: "Old Hill Street Police Station",
+      },
+      { url: "/assets/gallery/prague-national-museum.jpg", alt: "Prague National Museum" },
       { url: "/assets/gallery/vienna-building.jpg", alt: "Vienna Building" },
     ],
   },
@@ -20,7 +23,7 @@ export const PHOTOGRAPHY_STYLES: PhotographyStyle[] = [
       { url: "/assets/gallery/jiancing-historic-trail.jpg", alt: "Jiancing Historic Trail" },
       { url: "/assets/gallery/gosausee.jpg", alt: "Gosausee" },
       { url: "/assets/gallery/konigssee.jpg", alt: "Königssee" },
-      { url: "/assets/gallery/hallstat.jpg", alt: "Hallstatt" },
+      { url: "/assets/gallery/bad-ischl.jpg", alt: "Bad Ischl" },
     ],
   },
   {
@@ -30,8 +33,8 @@ export const PHOTOGRAPHY_STYLES: PhotographyStyle[] = [
       { url: "/assets/gallery/gamcheon-cultural-village.jpg", alt: "Gamcheon Cultural Village" },
       { url: "/assets/gallery/the-golden-bridge.jpg", alt: "The Golden Bridge" },
       { url: "/assets/gallery/cesky-krumlov.jpg", alt: "Český Krumlov" },
+      { url: "/assets/gallery/hallstat.jpg", alt: "Hallstat" },
       { url: "/assets/gallery/budapest.jpg", alt: "Budapest" },
-      { url: "/assets/gallery/buda-castle.jpg", alt: "Budapest at Night" },
     ],
   },
   {
